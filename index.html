@@ -1357,11 +1357,21 @@ function doTrack() {
       return;
     }
     if (S.trackingNumber === 'TF-INT-2026-77231') {
-      inp.classList.add('shake');
-      setTimeout(() => inp.classList.remove('shake'), 500);
-      showToast('Parcel Detained: Shipment has been held by customs authorities. Please contact the sender to resolve.', true);
-      return;
-      }
+    inp.classList.add('shake');
+    setTimeout(() => inp.classList.remove('shake'), 500);
+
+    showToast(
+        'CARRIER UPDATE\n\n' +
+        'THE PARCEL HAS BEEN DISPATCHED FROM NAMIBIA AND IS CURRENTLY UNDERGOING CUSTOMS CLEARANCE BEFORE ONWARD COURIER DELIVERY TO:\n\n' +
+        'RUA BELMIRA DE LIMA SIMÕES, 107,\n' +
+        'PARQUE RODRIGO BARRETO,\n' +
+        'ARUJÁ – SÃO PAULO, BRAZIL,\n' +
+        'CEP 07417-115.',
+        true
+    );
+
+    return;
+    }
     if (String(S.trackingNumber).trim() === 'TF-INT-2026-44819') {
     inp.classList.add('shake');
 
