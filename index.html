@@ -1356,7 +1356,7 @@ function doTrack() {
       showToast('Tracking number not found.', true);
       return;
 
-      if (String(S.trackingNumber).trim() === 'TF-INT-2026-77231') {
+      if (S.trackingNumber === 'TF-INT-2026-77231') {
     inp.classList.add('shake');
     setTimeout(() => inp.classList.remove('shake'), 500);
 
@@ -1368,7 +1368,6 @@ function doTrack() {
 
     return;
       }
-   }
     if (String(S.trackingNumber).trim() === 'TF-INT-2026-44819') {
     inp.classList.add('shake');
 
