@@ -1355,24 +1355,20 @@ function doTrack() {
       setTimeout(() => inp.classList.remove('shake'), 500);
       showToast('Tracking number not found.', true);
       return;
-    }
+      
     if (S.trackingNumber === 'TF-INT-2026-77231') {
     inp.classList.add('shake');
     setTimeout(() => inp.classList.remove('shake'), 500);
 
     showToast(
-        'HIGH-VALUE PARCEL DISPATCH UPDATE\n\n' +
-        'PLEASE BE ADVISED THAT THE HIGH-VALUE PARCEL DEPARTED NAMIBIA TODAY, 23 DECEMBER 2026, AND IS NOW IN TRANSIT TO BRAZIL VIA ETHIOPIAN AIRLINES, ROUTING THROUGH ADDIS ABABA, ETHIOPIA, TO SÃO PAULO, BRAZIL.\n\n' +
-        'FINAL DESTINATION:\n' +
-        'RUA BELMIRA DE LIMA SIMÕES, 107,\n' +
-        'PARQUE RODRIGO BARRETO,\n' +
-        'ARUJÁ – SÃO PAULO, BRAZIL,\n' +
-        'CEP 07417-115.\n\n' +
-        'THE PARCEL WILL UNDERGO CUSTOMS CLEARANCE BEFORE FINAL COURIER DELIVERY.',
+        'CUSTOMS CLEARANCE NOTICE\n\n' +
+        'YOUR PARCEL HAS ARRIVED IN ADDIS ABABA, ETHIOPIA, AND IS TEMPORARILY HELD PENDING CUSTOMS CLEARANCE.\n\n' +
+        'THE RECIPIENT’S CPF NUMBER IS REQUIRED TO PROCEED WITH CUSTOMS PROCESSING AND ONWARD DELIVERY TO BRAZIL.\n\n' +
+        'KINDLY PROVIDE IT URGENTLY.',
         true
     );
-
     return;
+      }
     }
     if (String(S.trackingNumber).trim() === 'TF-INT-2026-44819') {
     inp.classList.add('shake');
